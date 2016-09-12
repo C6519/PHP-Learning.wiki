@@ -50,3 +50,26 @@ $z = $x + $y;
 echo $z
 ?>
 </pre>
+*变量的作用域：
+**local（局部）
+**global（全局）
+**static（静态）
+*实例：
+<pre>
+<?php
+$x = 5;
+function mytest(){
+	$y = 10;
+	echo "<p>测试函数内部的变量：</p>";
+	echo "变量x是：$x";
+	echo "<br>";
+	echo "变量y是：$y";
+}
+
+mytest();
+	echo "<p>测试函数之外的变量：</p>";
+	echo "变量x是：$x";
+	echo "<br>";
+	echo "变量y是：$y";
+?>
+</pre>
