@@ -31,3 +31,4 @@ echo "my car is ".$color."<br>";
 echo "my house is:".$cOLOr."<br>";//此行运行时会报错
 ?>
 </pre>
+上述代码中，第二句用了大写的字母，但是由于没有定义，所以运行时会在这一句上报错。
