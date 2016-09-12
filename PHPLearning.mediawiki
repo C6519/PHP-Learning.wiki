@@ -6,7 +6,7 @@ Welcome to the PHP-Learning wiki!
 XXX
 ?>
 </pre>
-==2.php的注释有三种：//，#，/* * */==
+==2.注释==
 <pre>
 //三种注释
 #第二种注释
@@ -14,4 +14,20 @@ XXX
  *上面两种注释是单行的，现在这种第三种是成段的
 */
 </pre>
-==3.php代码对大小写不敏感，不论大小写都能识别，但是变量却对大小写敏感，大写和小写是不同的变量==
+==3.大小写的敏感问题==
+*php代码对大小写不敏感，比如下面的三句代码都能够正确的被识别：
+<pre>
+<?php
+echo "hello world";
+EChO "hello world";
+ECHO "hello world"
+?>
+</pre>
+*php代码对变量的大小写很敏感，比如下面的代码：
+<pre>
+<?php
+$color = "red";//php定义变量
+echo "my car is ".$color."<br>";
+echo "my house is:".$cOLOr."<br>";//此行运行时会报错
+?>
+</pre>
