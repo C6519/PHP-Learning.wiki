@@ -89,3 +89,49 @@ echo $z;
 ?>
 </pre>
 这样最后就会输出11的正确结果，因为在函数里面使用了全局变量global的关键字，使得x,y,z变成全局变量，在函数外也可以访问。
+*上例可以和下面的这段代码有同样的效果：
+<pre>
+<?php
+$x=5;
+$y=6;
+function myTest() {
+  $GLOBALS['y']=$GLOBALS['x']+$GLOBALS['y'];
+} 
+
+myTest();
+echo $y; // 输出 11
+?>
+</pre>
+PHP 同时在名为 $GLOBALS[index] 的数组中存储了所有的全局变量。下标存有变量名。这个数组在函数内也可以访问，并能够用于直接更新全局变量。
+*static关键字
+有时候在函数执行后，函数内的局部变量不需要删除，这种时候就可以使用static关键字来声明变量，例如：
+<pre>
+<?php
+
+function myTest() {
+  static $x=0;
+  echo $x;
+  $x++;
+}
+
+myTest();
+myTest();
+myTest();
+
+?>
+</pre>
+==5.echo/print==
+echo和print都可以起到输出的作用，echo能输出一个或一个以上的字符串，而print却只能输出一个字符串，并返回1，由于echo不返回，所以处理速度比print稍快。
+echo显示字符串可以直接以echo "XXXXXXX"的形式就可以。当需要输出变量的时候，可以参照如下的写法：
+<pre>
+<?php
+$txt1="I love";
+$txt2="learning PHP";
+$cars=array("Volvo","BMW","SAAB");
+
+print $txt1;
+print "<br>";
+print "Study PHP at $txt2";
+print "My car is a {$cars[0]}";
+?>
+</pre>
