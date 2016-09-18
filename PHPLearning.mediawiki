@@ -135,3 +135,19 @@ print "Study PHP at $txt2";
 print "My car is a {$cars[0]}";
 ?>
 </pre>
+==6.数据类型==
+常见的数据类型和其他语言类似，例如整数小数等都可以直接使用"$"进行声明创建，例如：$x=-1;$y=-1.234;数组类型用array关键字进行声明,如：$arr=array("A","B","c");对于对象类型，必须明确的声明，例如：
+<pre>
+<?php
+class Car
+{
+  var $color;
+  function Car($color="green") {
+    $this->color = $color;
+  }
+  function what_color() {
+    return $this->color;
+  }
+}
+?>
+</pre>
