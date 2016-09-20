@@ -33,7 +33,7 @@ echo "my house is:".$cOLOr."<br>";//此行运行时会报错
 ?>
 </pre>
 上述代码中，第二句用了大写的字母，但是由于没有定义，所以运行时会在这一句上报错。
-==4.变量==
+==4.变量与常量==
 *变量规则：
 **变量以 $ 符号开头，其后是变量的名称
 **变量名称必须以字母或下划线开头
@@ -120,6 +120,21 @@ myTest();
 
 ?>
 </pre>
+*常量：php里面的常量可以使用define关键字进行定义，例如
+<pre>
+<?php
+define ("GETTING","hahahahhahah");
+echo GETTING;
+?>
+</pre>
+上述的代码里面定义的常量对大小写敏感，如果在define里面做如下修改，则可定义一个对大小写不敏感的常量：
+<pre>
+<?php
+define ("GETTING","hahahahhahah",true);
+echo GeTTinG;
+?>
+</pre>
+
 ==5.echo/print==
 echo和print都可以起到输出的作用，echo能输出一个或一个以上的字符串，而print却只能输出一个字符串，并返回1，由于echo不返回，所以处理速度比print稍快。
 echo显示字符串可以直接以echo "XXXXXXX"的形式就可以。当需要输出变量的时候，可以参照如下的写法：
