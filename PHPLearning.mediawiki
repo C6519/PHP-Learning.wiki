@@ -166,3 +166,25 @@ class Car
 }
 ?>
 </pre>
+==7.运算符==
+===算术运算符与赋值运算符===
+算数运算符与赋值运算符等于java，c等都相同，同时+=等运算符也是合法的。
+===字符串运算符===
+* "."(串接符)例如：
+<pre>
+<?php
+$txt1 = "Hello";
+$txt2 = $txt1."World";
+echo $txt2
+?>
+</pre>
+上述的代码最后会输出“HelloWorld”。
+* ".="(串接赋值)；其用法类似于赋值运算符+=等，如：
+<pre>
+<?php
+$txt1 = "Hello";
+$txt1 .= "World";
+echo $txt
+?>
+</pre>
+上述代码的输出结果同样是“HelloWorld”。
